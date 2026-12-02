@@ -1,0 +1,2 @@
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:4px}.btn{min-width:220px}#hudTL{max-width:70vw}#hudTitle{font-size:15px}.lvl{width:100%}}
+@media (max-height:620px){.title{font-size:56px}.tag{margin-bottom:14px}.btn{padding:8px 20px;margin:4px auto}}

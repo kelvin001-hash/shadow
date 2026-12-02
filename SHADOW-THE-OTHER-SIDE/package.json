@@ -1,0 +1,11 @@
+{
+  "name": "shadow-the-other-side",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SHADOW: THE OTHER SIDE - a monochrome 2D psychological horror platformer (HTML5 Canvas, no dependencies).",
+  "scripts": {
+    "start": "npx --yes http-server -p 8080 -c-1 .",
+    "test": "node tools/smoke-test.mjs && node tools/playthrough.mjs && node tools/puzzle-test.mjs"
+  }
+}

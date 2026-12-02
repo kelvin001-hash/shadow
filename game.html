@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHADOW: THE OTHER SIDE</title><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/menu.css"><link rel="stylesheet" href="css/game.css"><link rel="stylesheet" href="css/effects.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-page="game" class="gamepage">
+<div id="stage"><canvas id="c"></canvas></div>
+<div id="hud">
+  <div id="hudTL"><div id="hudChapter"></div><div id="hudTitle"></div><div id="hudObj"></div></div>
+  <div id="hudTR"><div id="hudCol"></div><button id="hudMenu" class="btn tiny">ESC · PAUSE</button></div>
+  <div id="prompt"></div><div id="subtitle"></div><div id="toast"></div>
+</div>
+<div id="titleCard"></div><div id="choice"></div><div id="ending"></div><div id="fade"></div>
+<div id="begin" class="overlay begin"><h1 class="title">SHADOW</h1><p>Click or press ENTER to begin</p><p class="small">A / D move · SPACE jump · SHIFT sprint · S crouch · E interact · W climb · F flashlight · ESC pause</p></div>
+<div id="pause" class="overlay hidden">
+  <div id="pauseMain"><h2 class="subtitle">PAUSED</h2><button id="btnResume" class="btn">RESUME</button><button id="btnRestart" class="btn">RESTART LEVEL</button><button id="btnSettings" class="btn">SETTINGS</button><button id="btnMenu" class="btn">MAIN MENU</button></div>
+  <div id="pauseSettings" class="panel hidden"><h3>SETTINGS</h3><div id="pauseSettingsBody"></div><button id="btnSettingsBack" class="btn">BACK</button></div>
+</div>
+<div id="fatal" class="fatal hidden"></div>
+<script type="module" src="js/main.js"></script>
+</body></html>
